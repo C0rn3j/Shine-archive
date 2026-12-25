@@ -1,0 +1,121 @@
+// Effector Script file
+// Materials by Basic.
+// WARNING! This effector is SYSTEM ! Do not rename.
+// Version (1.00)
+
+.StartScript
+
+.Effector 'Materials'
+(
+  DeclareMaterial '<Default>'
+  (
+    Type 		 = Stone
+    Friction 		 = 1
+    FootSound 	 	 = player/beton_run_1_l.wav
+    RFootSound 		 = player/beton_run_1_r.wav
+    HitSound 		 = player/beton_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Pol'
+  (
+    Type 		 = Pol
+    Friction 		 = 1
+    FootSound 	 	 = alxsnd/pol_run_1_l.wav
+    RFootSound 		 = alxsnd/pol_run_1_r.wav
+    HitSound 		 = alxsnd/pol_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+
+  DeclareMaterial 'Metal'
+  (
+    Type 		 = Metal
+    Friction 	 	 = 1
+    FootSound 		 = player/metal_run_1_l.wav
+    RFootSound 		 = player/metal_run_1_r.wav
+    HitSound  		 = player/metal_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Stone'
+  (
+    Type 		 = Stone
+    Friction 		 = 1
+    FootSound 	 	 = player/beton_run_1_l.wav
+    RFootSound 		 = player/beton_run_1_r.wav
+    HitSound 		 = player/beton_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Wood'
+  (
+    Type		 = Wood
+    Friction 		 = 1
+    FootSound 		 = player/wood_run_1_l.wav
+    RFootSound 		 = player/wood_run_1_r.wav
+    HitSound 		 = player/wood_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Sand'
+  (
+    Type 		 = Sand
+    Friction 	   	 = 1
+    FootSound 		 = player/sand_run_1_l.wav
+    RFootSound 		 = player/sand_run_1_r.wav
+    HitSound 		 = player/sand_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Mud'
+  (
+    Type 		 = Mud
+    Friction 	   	 = 1
+    FootSound 		 = player/mud_run_1_l.wav
+    RFootSound 		 = player/mud_run_1_r.wav
+    HitSound 		 = player/mud_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+
+
+
+/*
+  DeclareMaterial 'Glass'
+  (
+    Type 		 = Glass
+    Friction 	 	 = 1
+    FootSound 		 = player/metal_run_1_l.wav
+    RFootSound 		 = player/metal_run_1_r.wav
+    HitSound 		 = player/metal_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Soft'
+  (
+    Type 		 = Soft
+    Friction 	   	 = 1
+    FootSound 		 = player/sand_run_1_l.wav
+    RFootSound 		 = player/sand_run_1_r.wav
+    HitSound 		 = player/sand_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+  DeclareMaterial 'Plastic'
+  (
+    Type 		 = Plastic
+    Friction 	   	 = 1
+    FootSound 		 = player/sand_run_1_l.wav
+    RFootSound 		 = player/sand_run_1_r.wav
+    HitSound 		 = player/sand_jump.wav
+    ExplodeSound 	 = ExplodeStone.wav
+  )
+
+ */
+
+)
+
+.EndScript
+
+

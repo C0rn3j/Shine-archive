@@ -1,0 +1,74 @@
+// That was TeslaN01. It's blue now! :)
+//
+
+.StartScript
+
+.Effector 'BlueTesla'
+(
+  ShineMap
+  (
+    NoLightmap
+    LMRes 		 = 2
+    LFType 		 = Color
+    LFPerPixel
+    LFScale 		 = 1
+  )
+  Params
+  (
+    Cull                 = none
+    Sort                 = additive
+  )
+  Layer '0'
+  (
+    map 		 = add2CM5_teleport/electric_blue3
+    blend 		 'ONE ONE'
+    rgbGen 		 'wave'
+    (
+      Type 		 = SawTooth
+      Level 		 = 0
+      Amp		 = 1
+      Phase		 = 0
+      Freq		 = 5
+    )
+    tcMod
+    (
+      Scale (UScale = 1 VScale = 0.5)
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.1
+        Start            = 0
+        Freq             = 1
+      )
+      Scroll (UScroll = 1 VScroll = 1)
+    )
+  )
+  Layer '1'
+  (
+    map			 = add2CM5_teleport/electric_blue1
+    blend		 'ONE ONE'
+    rgbGen		 'wave'
+    (
+      Type		 = Sin
+      Level		 = 0
+      Amp		 = 0.5
+      Phase		 = 0
+      Freq		 = 1
+    )
+    tcMod
+    (
+      Scale (UScale = 0.5 VScale = 0.5)
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.1
+        Start            = 0
+        Freq             = 1
+      )
+      Rotate (Angle = 180)
+      Scroll (UScroll = -1 VScroll = -1)
+    )
+  )
+)
+
+.EndScript

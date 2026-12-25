@@ -1,0 +1,109 @@
+// There is nothing new!
+// Just some necessary changes... 
+
+.StartScript
+
+/////////////////////////////// myLighting3-opaque //////////////////////////////
+
+.Effector 'myLighting3v2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map                  = T00/BLACK
+    AlphaGen 'Fixed'     = 1
+  )
+  Layer '1'
+  (
+    Map                  = T98/LASR01GH
+    Blend                'ONE ONE'
+    TexGen               = Environment
+    AlphaGen 'Fixed'     = 1
+    TexCoordMod
+    (
+      Scroll
+      (
+        VScroll          = 2
+      )
+    )
+  )
+)
+
+////////////// dence FogN07 //////////////////
+
+.Effector 'FogN07v2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (0.77 0.54 0.45)
+      Density            = 375
+      Axis               = 1
+    )
+  )
+)
+
+.Effector 'FogN11v2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (0.4 0.5 1)
+      Density            = 375
+      Axis               = 1
+    )
+  )
+)
+
+.Effector 'my_window'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    Cull                 = TwoSided
+    NoSpots
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps               = T98/LASR03G#0_6
+      Time               = 0.05
+      Loop
+    )
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+)
+
+.EndScript

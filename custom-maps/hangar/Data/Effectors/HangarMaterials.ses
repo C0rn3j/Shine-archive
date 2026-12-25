@@ -1,0 +1,96 @@
+
+.startscript
+
+
+.Effector 'Hangar/Samolet4'
+(
+  Params
+  (
+    Material = Metal
+    Detail = Detail/rough
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Hangar/Samolet4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Hangar/Gr2'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Hangar/Gr2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Hangar/Gr3'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Hangar/Gr5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Hangar/Gr5'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Hangar/Gr5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Hangar/Gr6'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Hangar/Gr6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.endscript

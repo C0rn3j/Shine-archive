@@ -1,0 +1,13 @@
+.StartScript
+
+.Effector 'BlackBox'
+(
+  Params
+  (
+    Nomipmaps
+    Sort                 = 2
+    SkyBox               = add2CM3/BLACK
+  )
+)
+
+.EndScript

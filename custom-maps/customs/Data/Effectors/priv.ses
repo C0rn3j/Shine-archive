@@ -1,0 +1,71 @@
+.StartScript
+
+.Effector 'sss'
+(
+  Params
+  (
+  Nomipmaps
+    Sort                 = 2
+    SkyBox               = priv/SKY12
+    SkyTessPoint 	 (10000 1048 0)
+    SkySmoothZone0 	 = 4000
+    SkySmoothZone1 	 = 8000
+    SkySmoothLayersMask  = 3
+  )
+  Layer '0'
+  (
+    DepthMask            = False
+    Map                  = priv/CLOUD27		
+    CloudsDepth          = 2048
+    CloudsSpeed          = 0.25
+    CloudsSize           = 8
+    SkyPointColor  	       (0 0.10 0.10)
+    SkySmoothCornerColor0      (0.30 0.10 0.10)
+    SkySmoothCornerColor1      (0.08 0.08 0.08)
+    SkyCornerColor             (0 0 0)  
+  )
+  Layer '1'
+  (
+    Map 		 = priv/CLOUD27
+    Blend 		 'ONE ONE'
+    CloudsDepth 	 = 2070
+    CloudsSpeed 	 = 0
+    CloudsSize 		 = 4
+    SkyPointColor  	       (0 0.10 0.10)
+    SkySmoothCornerColor0      (0.10 0.10 0.10)
+    SkySmoothCornerColor1      (0.08 0.08 0.08)
+    SkyCornerColor             (0 0 0)     
+  )
+)
+.Effector 'pr_res'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = priv/pr_res
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+
+.EndScript

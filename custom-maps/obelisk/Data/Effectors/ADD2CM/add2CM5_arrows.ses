@@ -1,0 +1,28 @@
+// Manually generated (copyrighted) fo add2CM5_arrows
+// red pendulous arrows	
+
+.StartScript
+
+.Effector 'RA'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    NoSpots
+  )
+  Layer '0'
+  (
+    Blend                'ONE ONE'
+    Sequence
+    (
+      Maps               = add2CM5_arrows/RA#0_11
+      Time               = 0.07
+      Loop
+    )
+  )
+)
+
+.EndScript

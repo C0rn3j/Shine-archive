@@ -1,0 +1,106 @@
+ -------------------- HISTORY FOR .PAS files after 2000/09/10 ---------------------------
+################ Log for File /cvsroot/quark/source/prog/QkHr2.pas,v 1.7 ###############
+>>>>   Log entry for rev 1.7  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/Game.pas,v 1.17 ###############
+>>>>   Log entry for rev 1.17  at 2000 09 18 <<<<
+proper indenting
+
+>>>>   Log entry for rev 1.16  at 2000 09 17 <<<<
+committed convex' generalization of texture format aliasing
+
+################ Log for File /cvsroot/quark/source/prog/Setup.pas,v 1.14 ###############
+>>>>   Log entry for rev 1.14  at 2000 09 18 <<<<
+added enum for startrek voyager elite force
+
+################ Log for File /cvsroot/quark/source/prog/QkHL.pas,v 1.6 ###############
+>>>>   Log entry for rev 1.6  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkMap.pas,v 1.17 ###############
+>>>>   Log entry for rev 1.17  at 2000 09 24 <<<<
+committed tiglaris .map loading and bezier texture missing fix
+
+>>>>   Log entry for rev 1.16  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkObjects.pas,v 1.26 ###############
+>>>>   Log entry for rev 1.26  at 2000 09 24 <<<<
+set name
+
+>>>>   Log entry for rev 1.25  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkMapPoly.pas,v 1.14 ###############
+>>>>   Log entry for rev 1.14  at 2000 09 24 <<<<
+committed tiglaris texture flag fix
+
+################ Log for File /cvsroot/quark/source/prog/QkSin.pas,v 1.7 ###############
+>>>>   Log entry for rev 1.7  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkWad.pas,v 1.14 ###############
+>>>>   Log entry for rev 1.14  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkTextures.pas,v 1.24 ###############
+>>>>   Log entry for rev 1.24  at 2000 09 18 <<<<
+added Texture Write Format setup entry processing(needed because texture aliasing)
+
+>>>>   Log entry for rev 1.23  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+################ Log for File /cvsroot/quark/source/prog/QkQ1.pas,v 1.1 ###############
+>>>>   Log entry for rev 1.1  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+}
+################ Log for File /cvsroot/quark/source/prog/QkQ2.pas,v 1.1 ###############
+>>>>   Log entry for rev 1.1  at 2000 09 14 <<<<
+Moved QTexture1 and QTexture2 into QkQ1.PAS and QkQ2.PAS
+
+}
+ -------------------- HISTORY FOR .py files after 2000/09/10 ---------------------------
+################ Log for File /cvsroot/quark/runtime/quarkpy/qdictionnary.py,v 1.23 ###############
+>>>>   Log entry for rev 1.23  at 2000 09 25 <<<<
+#set name
+#
+>>>>   Log entry for rev 1.22  at 2000 09 14 <<<<
+#Altered msg #5505
+#
+ -------------------- HISTORY FOR .qrk files after 2000/09/10 ---------------------------
+################ Log for File /cvsroot/quark/runtime/addons/DataHL.qrk,v 1.20 ###############
+>>>>   Log entry for rev 1.20  at 2000 09 21 <<<<
+//Added CVS revision-history
+//
+//
+// 2000-09-06   [CS] Added func_vehicle, func_vehiclecontrols and texture-links (Thanks to Fredrik "Stedden" Stedenfeldt)
+//
+// 2000-08-25   [TFC] Misc. changes
+################ Log for File /cvsroot/quark/runtime/addons/DataQ3.qrk,v 1.16 ###############
+>>>>   Log entry for rev 1.16  at 2000 09 24 <<<<
+//committed tiglaris texture name fix
+//
+################ Log for File /cvsroot/quark/runtime/addons/Defaults.qrk,v 1.57 ###############
+>>>>   Log entry for rev 1.57  at 2000 09 25 <<<<
+//set name
+//
+>>>>   Log entry for rev 1.56  at 2000 09 18 <<<<
+//added Texture Write Format setup entries (needed because texture aliasing)
+//added StarTrek EF support
+//
+>>>>   Log entry for rev 1.55  at 2000 09 17 <<<<
+//committed convex' generalization of texture format aliasing
+//
+################ Log for File /cvsroot/quark/runtime/addons/DataStarTrekEF.qrk,v 1.2 ###############
+>>>>   Log entry for rev 1.2  at 2000 09 18 <<<<
+//fixed typo
+//
+>>>>   Log entry for rev 1.1  at 2000 09 18 <<<<
+//new: StarTrek Voyager Elite Force Support file
+//
+//
+// 
+//template 2000-09-17
+//

@@ -1,0 +1,15 @@
+quarksnapshot_20000925
+
+ ----
+    2  81  cap:d
+        1  new cube:p
+       81  front:f
+       81  back:f
+       81  up:f
+       81  down:f
+       81  right:f
+       81  left:f
+       81  arch:d
+        0  inner:b2
+        0  front:b2
+        0  back:b2

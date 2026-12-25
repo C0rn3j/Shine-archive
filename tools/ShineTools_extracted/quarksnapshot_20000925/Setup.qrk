@@ -1,0 +1,274 @@
+QQRKSRC1
+// This file has been written by QuArK quarksnapshot_20000925
+// It's the text version of file: Setup.qrk
+
+{
+  Description = "This stores your settings"
+  General:config =
+  {
+    RecentFiles = "D:\MyProj\Engine3D\Shine\Utils\Bins\Data\Maps\shad.map"
+    RunVersion = '6.00011'
+    Date = "09.10.00"
+    Display:config =
+    {
+      MarsCaption = "1"
+    }
+    File Associations:config =
+    {
+      .pcx = "1"
+      .bmp = "1"
+      .tga = "1"
+      .jpg = "1"
+    }
+  }
+  Games:config =
+  {
+    GameCfg = "Shine"
+    Shine:config =
+    {
+      Directory = "I:\MyProj\Engine3D\Shine\MyGame\Bin\Release"
+      QBSP1 = "I:\MyProj\Engine3D\Shine\MyGame\Bin\Release\ShineMap.exe"
+      AddOns = "DataShine.qrk"$0D"DataShineTxt.qrk"$0D"ShineArchLib.qrk"
+      Palette = ":pics/colormap.pcx"
+      Console = ""
+    }
+  }
+  Map:config =
+  {
+    Layouts:config =
+    {
+      _layout = "4 views (a)"
+      Classic:config =
+      {
+        LeftPanel = $B4
+        LeftPanelV = '0.37000'
+        ViewMode = "ww"
+        vsec = '0.40000'
+        tb_display = "((0, 0, 0, 0), 'topdock', 0, 0, 1)"
+        tb_movepal = "((0, 0, 0, 0), 'topdock', 363, 0, 1)"
+        tb_dragmodes = "((0, 0, 0, 0), 'topdock', 262, 0, 1)"
+      }
+      4 views (a):config =
+      {
+        LeftPanel = $B4
+        LeftPanelV = '0.37000'
+        ViewMode = "wwww"
+        secs = '0.55000 0.40000'
+        tb_display = "((0, 0, 0, 0), 'topdock', 0, 0, 1)"
+        tb_movepal = "((0, 0, 0, 0), 'topdock', 363, 0, 1)"
+        tb_dragmodes = "((0, 0, 0, 0), 'topdock', 262, 0, 1)"
+      }
+    }
+  }
+  Toolbars and Menus:config =
+  {
+    Main:config =
+    {
+      SepWidth = '160'
+      Pos = "max"
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      menu 2:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '403'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      new files:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '338'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    tb Texture Browser...:config =
+    {
+      Pos = "max"
+      SepWidth = '200'
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      folders:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '384'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    Config:config =
+    {
+      Pos = '0.30078 0.24730 0.93359 0.93649'
+      SepWidth = '166'
+    }
+    Image:config =
+    {
+      SepWidth = '160'
+      Pos = '0 0 0.84082 0.94054'
+      image:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '233'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    Texture list:config =
+    {
+      SepWidth = '237'
+      Pos = '0 0 0.76563 0.94054'
+      texture list:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '233'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    Texture:config =
+    {
+      SepWidth = '200'
+      Pos = '0 0 0.80176 0.94054'
+      texture:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '233'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    QtxFolder:config =
+    {
+      SepWidth = '246'
+      Pos = '0 0 0.75684 0.94054'
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    tb New map items...:config =
+    {
+      Pos = '0.40039 0.30000 1 1'
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+    tb New files...:config =
+    {
+      Pos = '0.14844 0.18243 0.45020 0.68243'
+      menu:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '0'
+        DockPos = '0'
+        FloatLeft = '4'
+        FloatTop = '0'
+        FloatRight = '4'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+      new files:config =
+      {
+        DockedTo = "topdock"
+        DockRow = '1'
+        DockPos = '0'
+        FloatLeft = '0'
+        FloatTop = '0'
+        FloatRight = '0'
+        FloatBottom = '0'
+        FloatRightX = '0'
+      }
+    }
+  }
+}

@@ -1,0 +1,225 @@
+// Effector Script file
+//
+// -ED effector textures.
+//
+// Version (1.00) by -ED
+
+.StartScript
+
+.Effector 'brownydark'
+(
+  Params
+  (
+  Nomipmaps
+    Sort                 = 2
+    SkyBox               = T99/SKY01
+    SkyTessPoint 	 (2048 1536 512)
+    SkySmoothZone0 	 = 3000
+    SkySmoothZone1 	 = 9000
+    SkySmoothLayersMask  = 3
+  )
+  Layer '0'
+  (
+    DepthMask            = False
+    Map                  = T99/CLOUD_UP
+    CloudsDepth          = 2048
+    CloudsSpeed          = 0.45
+    CloudsSize           = 8
+    SkyPointColor  	       (0.70 0.60 0.50) 
+    SkySmoothCornerColor0      (0.40 0.30 0.30)
+    SkySmoothCornerColor1      (0.10 0.10 0.08)
+    SkyCornerColor             (0 0 0)
+  )
+  Layer '1'
+  (
+    Map 		 = T99/CLOUD_BLACK
+    Blend 		 'ONE ONE'
+    CloudsDepth 	 = 2100
+    CloudsSpeed 	 = 0
+    CloudsSize 		 = 16
+    SkyPointColor  	       (0.3 0.05 0)
+    SkySmoothCornerColor0      (0.2 0.05 0)
+    SkySmoothCornerColor1      (0.1 0.05 0)
+    SkyCornerColor             (0 0 0)  
+  )
+)
+
+.Effector 'monitor1'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = SciFi/MO#6_9
+      Time = 0.2
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.1)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'monitor2'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = SciFi/MO#1_2
+      Time = 0.2
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.1)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'monitor3'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = SciFi/MO#3_5
+      Time = 0.2
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.1)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'keybrd'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = SciFi/SIL#1_6
+      Time = 0.2
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.1)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'fogmars'
+(
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (64 8 8)
+      Density            = 120
+      Axis               = 1
+    )
+  )
+)
+
+.Effector 'fogbezh'
+(
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (207 200 175)
+      Density            = 666
+      Axis               = 1
+    )
+  )
+)
+
+.EndScript

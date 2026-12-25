@@ -1,0 +1,52 @@
+// Effector Script file
+// There is nothing new!
+// Just some necessary changes... 
+
+.StartScript
+
+// Shield with emblem
+
+.Effector 'env_emblem'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM1/emblem
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+//    Blend 'ONE ONE'
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.03)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .5
+        VScale = .7
+      )
+    )
+  )
+)
+
+.Effector 'Clipp'
+(
+  Params
+  (
+    Nomipmaps
+    Sort                 = 2
+    SkyBox               = add2CM3/BLACK
+  )
+)
+
+.EndScript

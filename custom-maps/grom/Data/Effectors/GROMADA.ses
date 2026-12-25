@@ -1,0 +1,153 @@
+// Effector Script file
+//
+// Particles - RAIN EFFECTS
+//
+
+.StartScript
+
+.Effector 'GRainN01'
+(
+  Params
+  (
+    Sort                 = 7
+  )
+    ClientEffect           'ParticleSpray'
+    (
+      StartPos             (0 0 0)
+      VarStartPos          (470 0 0)
+      TotalParticles       = 3
+      Emits                = 50
+      VarEmits             = 50
+    Particle
+    (
+      Lines
+      Yaw                  = 0
+      VarYaw               = 360
+      Pitch                = -90
+      VarPitch             = 0
+      Speed                = 00.1
+      VarSpeed             = 0
+      Life                 = 14
+      VarLife              = 0
+      StartColor           (0.5 0.5 0.6 0.3)
+      EndColor             (0.3 0.3 0.3 0.1)
+      Force                (0 0 -2)
+      Size                 = 1
+    )
+  )
+  Layer '0'
+  (
+    Map                  = $whiteimage
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    RgbGen               = FromClient
+  )
+)
+
+.Effector 'GRainN02'
+(
+  Params
+  (
+    Sort                 = 7
+  )
+    ClientEffect           'ParticleSpray'
+    (
+      StartPos             (0 0 0)
+      VarStartPos          (340 0 0)
+      TotalParticles       = 2
+      Emits                = 50
+      VarEmits             = 50
+    Particle
+    (
+      Lines
+      Yaw                  = 0
+      VarYaw               = 360
+      Pitch                = -90
+      VarPitch             = 0
+      Speed                = 00.1
+      VarSpeed             = 0
+      Life                 = 14
+      VarLife              = 0
+      StartColor           (0.5 0.5 0.6 0.3)
+      EndColor             (0.3 0.3 0.3 0.1)
+      Force                (0 0 -2)
+      Size                 = 1
+    )
+  )
+  Layer '0'
+  (
+    Map                  = $whiteimage
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    RgbGen               = FromClient
+  )
+)
+
+.Effector 'GRainN03'
+(
+  Params
+  (
+    Sort                 = 7
+  )
+    ClientEffect           'ParticleSpray'
+    (
+      StartPos             (0 0 0)
+      VarStartPos          (0 180 0)
+      TotalParticles       = 1
+      Emits                = 50
+      VarEmits             = 50
+    Particle
+    (
+      Lines
+      Yaw                  = 0
+      VarYaw               = 360
+      Pitch                = -90
+      VarPitch             = 0
+      Speed                = 00.1
+      VarSpeed             = 0
+      Life                 = 14
+      VarLife              = 0
+      StartColor           (0.5 0.5 0.6 0.3)
+      EndColor             (0.3 0.3 0.3 0.1)
+      Force                (0 0 -2)
+      Size                 = 1
+    )
+  )
+  Layer '0'
+  (
+    Map                  = $whiteimage
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    RgbGen               = FromClient
+  )
+)
+
+.Effector 'BLIK'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (1 1 0 1)
+//    RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = T09/LITE11ED
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.EndScript
+
+
+

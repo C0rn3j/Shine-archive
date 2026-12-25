@@ -1,0 +1,28 @@
+// This effectors is created me for participation in competition spent of a magazine 
+// "Game.EXE" " Hired Team - Trial ".
+//
+// My custom textures - materials
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000 Version 1.1
+
+.StartScript
+
+.Effector 'celtic_wall/wall_wood1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = celtic_wall/wall_wood1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.EndScript

@@ -1,0 +1,80 @@
+// This effectors is created me for participation in competition spent of a magazine 
+// "Game.EXE" " Hired Team - Trial ".
+// Transholes ( Grates, etc... )
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000
+
+.StartScript
+
+.Effector 'celtic_misk/grate1a'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = celtic_misk/grate1a
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+
+.Effector 'maxxx_floor_fog1'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (1.0 0.75 0.5)
+      Density            = 500
+      Axis               = 1
+    )
+  )
+)
+
+.Effector 'planet_maxxx_evilmoon'
+(
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -2
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = celtic_sky/planet_maxxx_evilmoon
+    Blend                'ONE ONE' 
+    RgbGen 		 = FromClient
+  )
+)
+
+             
+.EndScript

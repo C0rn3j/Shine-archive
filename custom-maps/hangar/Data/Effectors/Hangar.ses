@@ -1,0 +1,959 @@
+
+.startscript
+.effector 'fonar'
+(
+  params
+  (
+	material = glass
+  )
+  layer '0'
+  (
+	map = $lightmap
+  )
+  layer '1'
+  (
+	map = T03/ceil02m0
+	blend 'DST_COLOR ZERO' 
+  )	
+  layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.12)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.3
+        VScale 		 = 0.4
+      )
+    )
+  )	
+
+)
+
+.Effector 'envsmooth'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_2f4z
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.18)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.7
+      )
+    )
+  )
+)
+
+
+.Effector 'envsmooth1'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_2f4z
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.18)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = .25
+        VScale 		 = .25
+      )
+    )
+  )
+)
+
+
+.Effector 'EnvMet1'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_1b4
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.06)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.7
+      )
+    )
+  )
+)
+
+
+.Effector 'EnvMet1Smooth'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_2f4z
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.06)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.7
+      )
+    )
+  )
+)
+
+
+
+.Effector 'EnvMet2'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_1b2
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.06)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.7
+      )
+    )
+  )
+)
+
+
+.Effector 'EnvMet2Smooth'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = tech_2/t2_2f2z
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.06)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.7
+      )
+    )
+  )
+)
+
+
+
+.Effector 'envpipe'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = t01/PIPE01E0
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = env/Chrome
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.12)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 0.5
+        VScale 		 = 0.5
+      )
+    )
+  )
+)
+
+
+.Effector 'invmet'
+(
+  ShineMap
+  (
+    NoLightmap
+    NoDetail
+    PolygonOffset
+    NoSpots
+  )
+
+  params
+  (
+	material = Metal
+  )
+
+)
+
+
+.Effector 'BigLampFlare'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = BigCorona
+    RgbStyle             'Fixed' (1 1 1 0.5)
+    ColorScale           = 2
+    Offset               = 6
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE08V1
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'BigLampFlare1'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = BigCorona
+    RgbStyle             'Fixed' (1 1 1 0.5)
+    ColorScale           = 1
+    Offset               = 6
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T00/WHITE
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+
+
+
+.Effector 'BigCorona'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = Nearest
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = 10
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'one zero'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+;    AlphaGen = 'Fixed' (0.5)	
+  )
+)
+
+
+.Effector 'FogPodval'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (1 1 1)
+      Density            = 300
+      Axis               = 1
+    )
+  )
+)
+
+
+
+
+.Effector 'SvetoforRed'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaN01
+    RgbStyle             'Fixed' (1 0 0.05 .7)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE10V7
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'LampNeon'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaNeon
+    RgbStyle             'Fixed' (1 .65 .5 1)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = Hangar/Light1
+    Blend                'DST_COLOR ZERO'
+  )
+
+)
+
+.Effector 'CoronaNeon'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1.4
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/2
+    Blend                'one one'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+  )
+)
+
+
+.Effector 'LampBlue'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaBlue
+    RgbStyle             'Fixed' (.55 .8 1)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE06V1
+    Blend                'DST_COLOR ZERO'
+  )
+
+)
+
+.Effector 'CoronaBlue'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1.3
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/3
+    Blend                'one one'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+  )
+)
+
+
+.Effector 'CoronaClEf'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = 16
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'one one'
+    DepthMask
+    RgbGen               = 'Fixed' (1 .65 .5 1)   
+  )
+)
+
+
+.Effector 'LampNakal'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaNakal
+    RgbStyle             'Fixed' (1 .65 .5 .5)
+    ColorScale           = 2
+    offset               = 4.5
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE08V1
+    Blend                'DST_COLOR ZERO'
+  )
+
+)
+
+
+.Effector 'CoronaNakal'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1.5
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/6
+    Blend                'one one'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+  )
+)
+
+
+.Effector 'LampLift'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaLift
+    RgbStyle             'Fixed' (1 1 1 .5)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE10V3
+    Blend                'DST_COLOR ZERO'
+  )
+
+)
+
+
+.Effector 'CoronaLift'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1.5
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/5
+    Blend                'one one'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+  )
+)
+
+
+.Effector 'LampHangar'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaHangar
+    RgbStyle             'Fixed' (.7 .85 1 .5)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE05V2
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'CoronaHangar'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'one one'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient    
+  )
+)
+
+
+.Effector 'LampProjector'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaProjector1
+    RgbStyle             'Fixed' (1 1 1 .5)
+    ColorScale           = 2
+//    offset	         = 100 
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE05V2
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'CoronaProjector1'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 8
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1.4
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'SRC_ALPHA ONE'
+    AlphaGen 'Fixed' = .7
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient
+//   AlphaGen 'Fixed' = .7
+  )
+)
+
+
+.Effector 'LampProjector2'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaProjector2
+    RgbStyle             'Fixed' (1 1 1 .5)
+    ColorScale           = 2
+    Offset	         = 24 
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE05V2
+    Blend                'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'CoronaProjector2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = 25
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'ONE ONE'
+ //   NoDepthTest
+ //   DepthMask
+    RgbGen               = 'Fixed' (1 1 1 .5)
+  )
+)
+
+
+.Effector 'RayProjector'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Layer '0'
+  (
+    Map                  = Hangar/RayGrad2
+    Blend                'one one'
+  )
+)
+
+
+.Effector 'RayProjector1'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    nospots
+    Cull = Front
+  )
+  Layer '0'
+  (
+    Map                  = T10/WATR02C4
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'VertDecay' (0.4 0.001 10)
+  )
+)
+
+
+.Effector 'RayProjector2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    nospots
+    Cull = Front
+  )
+  Layer '0'
+  (
+    Map                  = Hangar/RayGrad3
+    Blend                'SRC_ALPHA ONE'
+    AlphaGen 'Fixed' = .18
+  )
+)
+
+
+
+.Effector 'BlueSpark'
+(
+  Params
+  (
+    Sort                 = 7
+  )
+  ClientEffect           'ParticleSpray'
+    (
+      StartPos             (0 0 0)
+      VarStartPos          (0 0 0)
+      TotalParticles       = 20
+      Emits                = 20
+      VarEmits             = 5
+    Particle
+    (
+      PolySegs
+      Yaw                  = 0
+      VarYaw               = 360
+      Pitch                = 0
+      VarPitch             = 120
+      Speed                = 0
+      VarSpeed             = 0.5
+      Life                 = 180
+      VarLife              = 10
+//      StartColor           (0.5 1 1 1)
+//      EndColor             (1 1 0 0)
+      Force                (0 0 -0.05)
+      SegmOffs             = 0.05
+      SegmsMax             = 5
+
+      Size                 = 5
+      VarStartSize         = .2
+    )
+  )
+  Layer '0'
+  (
+    Map                  = Hangar/Spark3
+    Blend                'One One'
+    RgbGen               = 'Fixed' (1 1 1 1)
+  )
+)
+
+.effector 'LampGlass'
+(
+ShineMap
+  (
+    NoLightmap
+  )
+//  params
+// (
+//	material = glass
+// )
+//  layer '0'
+// (
+//	map = $lightmap
+//  )
+  layer '0'
+  (
+	map = T09/LITE11EI
+	blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA' 
+        AlphaGen 'Fixed' = .15
+  )	
+
+)
+
+.effector 'LampDayLight'
+(
+ShineMap
+  (
+    	NoLightmap
+  )
+  params
+  (
+	material = glass
+        NoSpots
+  )
+//  layer '0'
+// (
+//	map = $lightmap
+//  )
+  layer '0'
+  (
+	map = Hangar/DL2
+	blend 'ONE ZERO' 
+//        AlphaGen 'Fixed' = .15
+  )	
+ 
+)
+
+
+.effector 'LampDayLight_BackSide1'
+(
+  params
+  (
+        NoSpots
+  )
+  layer '0'
+  (
+	map = $lightmap
+  )
+  layer '1'
+  (
+	map = T09/LITE10V0
+  )	
+ 
+)
+
+
+.endscript

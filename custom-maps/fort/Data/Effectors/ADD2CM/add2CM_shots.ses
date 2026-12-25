@@ -1,0 +1,67 @@
+.StartScript
+
+.Effector 'Fort'
+(
+  Params
+  (
+    Cull = TwoSided
+    NoMipmaps
+    Sort = Opaque
+  )
+
+  Layer '0'
+  (
+    Map         = add2CM_shots/fort
+    NoDepthTest
+  )
+)
+
+.Effector 'Second'
+(
+  Params
+  (
+    Cull = TwoSided
+    NoMipmaps
+    Sort = Opaque
+  )
+
+  Layer '0'
+  (
+    Map         = add2CM_shots/second
+    NoDepthTest
+  )
+)
+
+.Effector 'Third'
+(
+  Params
+  (
+    Cull = TwoSided
+    NoMipmaps
+    Sort = Opaque
+  )
+
+  Layer '0'
+  (
+    Map         = add2CM_shots/third
+    NoDepthTest
+  )
+)
+
+.Effector 'obelisk'
+(
+  Params
+  (
+    Cull = TwoSided
+    NoMipmaps
+    Sort = Opaque
+  )
+
+  Layer '0'
+  (
+    Map         = add2CM_shots/obelisk
+    NoDepthTest
+  )
+)
+
+.EndScript

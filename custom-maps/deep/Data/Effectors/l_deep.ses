@@ -1,0 +1,427 @@
+// l_deep.ses	2 effectors
+// 
+//	special for level 'deep'
+//	Author: Shishkin K.Denis
+
+.StartScript
+
+
+/*
+-----------------------------------------------------------------------------
+eMonolith
+
+
+-----------------------------------------------------------------------------
+*/
+.Effector 'eMonolith'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = CASPER/green20
+    Blend 'DST_COLOR ZERO'
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eDisplayBig
+
+
+-----------------------------------------------------------------------------
+*/
+.Effector 'eDisplayBig'
+(
+  Params
+  (
+   Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps               = scifi/stab#1_6
+      Time               = 0.3
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map = env/Chrome
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.1)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eShadow1
+
+
+-----------------------------------------------------------------------------
+*/
+.Effector 'eShadow1'
+(
+  Params
+  (
+   Material = Metal
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps               = _deep/venshad00##00_35
+      Time               = 0.03
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+//    AlphaGen 'Fixed' (0.1)
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eFog1
+
+
+туман
+-----------------------------------------------------------------------------
+*/
+.Effector 'eFog1'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (0.9 1 0.3)
+      Density            = 300
+      Axis               = 1
+    )
+/*    FogGen
+    (
+      Type               = Sin
+      Level              = 300
+      Amp                = 50
+      Phase              = 0
+      Freq               = 0.3
+    )
+*/
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eFlareRed
+
+
+-----------------------------------------------------------------------------
+*/
+.Effector 'eFlareRed'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Flare
+  (
+    Flare                = CoronaN01
+    RgbStyle               'Fixed' (0.1 0.3 0.2 0.1)
+    ColorScale           = 2
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T09/LITE08V3
+    Blend                'DST_COLOR ZERO'
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eFogWater
+
+
+туман в воде
+-----------------------------------------------------------------------------
+*/
+.Effector 'eFogWater'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    FogOnly
+    Cull                 = TwoSided
+    FogParms
+    (
+      Color              (0 0 0.3)
+      Density            = 200
+      Axis               = 1
+    )
+/*    FogGen
+    (
+      Type               = Sin
+      Level              = 300
+      Amp                = 50
+      Phase              = 0
+      Freq               = 0.3
+    )
+*/
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eWater
+
+
+вода
+-----------------------------------------------------------------------------
+*/
+.Effector 'eWater'
+(
+  Params
+  (
+    TessSize             = 64
+    DeformVertexes       'Wave'
+    (
+      Div                = 150
+      DeformGen
+      (
+        Type             = Sin
+        Level            = 0
+        Amp              = 1
+        Phase            = 0
+        Freq             = 0.5
+      )
+    )
+  )
+  Layer '0'
+  (
+    Map                  = T10/Water10
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed'     = 0.2
+    TexCoordMod
+    (
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.05
+        Start            = 0
+        Freq             = 0.1
+      )
+    )
+
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eGlass
+
+
+блестящее стекло
+-----------------------------------------------------------------------------
+*/
+.Effector 'eGlass2'
+(
+  Params
+  (
+   Material = Metal
+  )
+  Layer '0'
+  (
+    Map                  = _deep/blue
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.2)
+  )
+  Layer '1'
+  (
+    Map = env/Chrome1
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.2)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'eGlass'
+(
+  Params
+  (
+   Material = Metal
+  )
+  Layer '0'
+  (
+    Map                  = _deep/blue
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.07)
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    DepthFunc            = Equal
+    AlphaGen 'Fixed' (0.1)
+  )
+  Layer '2'
+  (
+    Map = env/Chrome1
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.08)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+
+.Effector 'eGlass3'
+(
+  Params
+  (
+   Material = Metal
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    DepthFunc            = Equal
+    AlphaGen 'Fixed' (0.05)
+  )
+ Layer '1'
+  (
+    Map                  = T12/HOLE05y6
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '2'
+  (
+    Map = t10/watr02cg
+    TexGen  = Environment
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 'Fixed' (0.08)
+    tcMod
+    (
+      Scale
+      (
+        UScale = .7
+        VScale = 1.2
+      )
+    )
+  )
+)
+/*
+-----------------------------------------------------------------------------
+eDeepSky
+
+
+"небо" под водой
+-----------------------------------------------------------------------------
+*/
+.Effector 'eDeepSky'
+(
+  Params
+  (
+    Nomipmaps
+    Sort                 = 2
+    SkyBox               = _deep/dSky1
+    SkyTessPoint 	 (0 10 0)
+//    SkySmoothZone0 	 = 4000
+//    SkySmoothZone1 	 = 8000
+//    SkySmoothLayersMask  = 3
+  )
+)
+/*
+-----------------------------------------------------------------------------
+edSky_up
+
+
+-----------------------------------------------------------------------------
+*/
+.Effector 'edSky1_up'
+(
+  Params
+  (
+    Nomipmaps
+    Nodetail
+//    Sort                 = 2
+  )
+    Layer '0'
+  (
+    Map                  = _deep/dSky1_up
+ //   Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'edSky1_ft'
+(
+  Params
+  (
+    Nomipmaps
+    Nodetail
+)
+    Layer '0'
+  (
+    Map                  = _deep/dSky1_ft
+   // Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'edSky1_lf'
+(
+  Params
+  (
+    Nomipmaps
+    Nodetail
+)
+    Layer '0'
+  (
+    Map                  = _deep/dSky1_lf
+   // Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+//-----------------------------------------------------------------
+.EndScript

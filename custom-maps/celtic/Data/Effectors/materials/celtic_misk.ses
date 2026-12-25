@@ -1,0 +1,46 @@
+// This effectors is created me for participation in competition spent of a magazine 
+// "Game.EXE" " Hired Team - Trial ".
+//
+// My custom textures - materials
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000 Version 1.1
+
+.StartScript
+
+.Effector 'celtic_misk/floor1wood'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = celtic_misk/floor1wood
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'celtic_misk/lip1_d'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = celtic_misk/lip1_d
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.EndScript

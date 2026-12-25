@@ -1,0 +1,59 @@
+// This effectors is created me for participation in competition  
+// spent of a magazine "Game.EXE" " Hired Team - Trial ".
+//
+// Ordinary Red Fire (without alpha-channel)
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000 Version 1.0
+
+.StartScript
+
+.Effector 'celtic_misk/myfire00'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    NoSpots
+    Material             = HotLava
+    Cull 		 = TwoSided
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps               = CELTIC_MISK/MYFIRE0#0_7
+      Time               = 0.1
+      Loop
+    )
+    Blend                'ONE ONE'
+  )
+)
+
+.Effector 'celtic_misk/myfire_g00'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    NoSpots
+    Material             = HotLava
+    Cull 		 = TwoSided
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps               = CELTIC_MISK/MYFIRE_g0#0_7
+      Time               = 0.1
+      Loop
+    )
+    Blend                'ONE ONE'
+  )
+)
+
+.EndScript

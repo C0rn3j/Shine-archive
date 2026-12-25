@@ -1,0 +1,72 @@
+
+-------------------------------------------
+*** Begin ShineMap ***
+
+	Load all effector files...
+	scanning in directory:
+	d:\Games\Htt\Data\effectors/
+	  115 Effector files found.
+	Construct Effector '<default>'...
+	Ok.
+	Compile Default Model Effector ("Models/<Default>")...
+	Ok.
+	Compile System Effector 'SunFlares'...
+	Ok.
+	Compile System Effector 'Materials'...
+	Ok.
+	1 threads
+WILL light when done.
+WILL vis when done.
+	entering d:\Games\Htt\Bin\tmpQuArK\maps/catacombs_ctf.map
+*** Object 0, Brush 225: different face contents
+*** Object 0, Brush 405: different face contents
+*** Object 0, Brush 411: different face contents
+	  669 brushes
+	  290 detail brushes
+	    3 patchs
+	    0 curve brushes
+	    0 clipbrushes
+	 5998 total sides
+	 1934 boxbevels
+	    0 edgebevels
+	  221 bsp_objects
+	 5666 planes
+	    0 areaportals
+	 3911 texinfo
+	size: (-4112.0, -1936.0, -1344.0)
+	      (1296.0, 1264.0, 208.0)
+	Writing catacombs_ctf.spt
+	Writing catacombs_ctf.slv
+	Done compile level file 'catacombs_ctf.slv'
+	   25 seconds elapsed
+	  --- Shine Vis ----
+	1 threads
+	Reading catacombs_ctf.slv
+	Reading catacombs_ctf.spt
+	 245 pleafs
+	 449 portals
+	Average leafs visible: 31
+	Building PHA...
+	Average leafs hearable: 75
+	Writing catacombs_ctf.slv
+	Done compile level file 'catacombs_ctf.slv'
+	 10.0 seconds elapsed
+	  --- Lighting --- 
+	Extra wide detail tracing
+	Default Lightmap resolution: 16
+	1 threads
+	Reading catacombs_ctf.slv
+	World sky color: (0 0 0)
+	World sun color: (0 0 0)
+	World sun direction: (0.429 0.286 0.857)
+	  185 light emitting surfaces
+	    0 Flares
+	    0 Flare Styles
+	 77 point lights
+	 192 area lights
+	85 x 50 x 12 = 51000 grid
+	  532341 visible samples
+	  172983 occluded samples
+	Writing catacombs_ctf.slv
+	Done compile level file 'catacombs_ctf.slv'
+	  925 seconds elapsed

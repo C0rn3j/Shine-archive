@@ -1,0 +1,126 @@
+
+-------------------------------------------
+*** Begin ShineMap ***
+
+	Load all effector files...
+	scanning in directory:
+	d:\Games\Htt\Data\effectors/
+	  115 Effector files found.
+	Construct Effector '<default>'...
+	Ok.
+	Compile Default Model Effector ("Models/<Default>")...
+	Ok.
+	Compile System Effector 'SunFlares'...
+	Ok.
+	Compile System Effector 'Materials'...
+	Ok.
+	1 threads
+WILL light when done.
+WILL vis when done.
+	entering d:\Games\Htt\Bin\tmpQuArK\maps/university_ctf.map
+*** Object 0, Brush 219: different face contents
+*** Object 0, Brush 222: different face contents
+*** Object 0, Brush 225: different face contents
+*** Object 0, Brush 231: different face contents
+*** Object 0, Brush 234: different face contents
+*** Object 0, Brush 237: different face contents
+*** Object 0, Brush 240: different face contents
+*** Object 0, Brush 264: different face contents
+*** Object 0, Brush 267: different face contents
+*** Object 0, Brush 270: different face contents
+*** Object 0, Brush 273: different face contents
+*** Object 0, Brush 276: different face contents
+*** Object 0, Brush 279: different face contents
+*** Object 0, Brush 280: different face contents
+*** Object 0, Brush 281: different face contents
+*** Object 0, Brush 282: different face contents
+*** Object 0, Brush 283: different face contents
+*** Object 0, Brush 284: different face contents
+*** Object 0, Brush 285: different face contents
+*** Object 0, Brush 287: different face contents
+*** Object 0, Brush 288: different face contents
+*** Object 0, Brush 289: different face contents
+*** Object 0, Brush 290: different face contents
+*** Object 0, Brush 291: different face contents
+*** Object 0, Brush 293: different face contents
+*** Object 0, Brush 294: different face contents
+*** Object 0, Brush 295: different face contents
+*** Object 0, Brush 302: different face contents
+*** Object 0, Brush 303: different face contents
+*** Object 0, Brush 304: different face contents
+*** Object 0, Brush 305: different face contents
+*** Object 0, Brush 306: different face contents
+*** Object 0, Brush 307: different face contents
+*** Object 0, Brush 308: different face contents
+*** Object 0, Brush 312: different face contents
+*** Object 0, Brush 313: different face contents
+*** Object 0, Brush 314: different face contents
+*** Object 0, Brush 315: different face contents
+*** Object 0, Brush 316: different face contents
+*** Object 0, Brush 317: different face contents
+*** Object 0, Brush 319: different face contents
+*** Object 0, Brush 320: different face contents
+*** Object 0, Brush 321: different face contents
+*** Object 0, Brush 325: different face contents
+*** Object 0, Brush 328: different face contents
+*** Object 0, Brush 331: different face contents
+*** Object 0, Brush 334: different face contents
+*** Object 0, Brush 337: different face contents
+*** Object 0, Brush 340: different face contents
+*** Object 0, Brush 388: different face contents
+*** Object 0, Brush 391: different face contents
+*** Object 0, Brush 394: different face contents
+*** Object 0, Brush 397: different face contents
+*** Object 0, Brush 400: different face contents
+*** Object 0, Brush 403: different face contents
+*** Object 0, Brush 406: different face contents
+*** Object 0, Brush 409: different face contents
+	  840 brushes
+	  475 detail brushes
+	    0 patchs
+	    0 curve brushes
+	    0 clipbrushes
+	 6790 total sides
+	 1723 boxbevels
+	    0 edgebevels
+	  208 bsp_objects
+	 5312 planes
+	    0 areaportals
+	 4301 texinfo
+	size: (-2320.0, -784.0, -128.0)
+	      (2320.0, 1936.0, 416.0)
+	Writing university_ctf.spt
+	Writing university_ctf.slv
+	Done compile level file 'university_ctf.slv'
+	   50 seconds elapsed
+	  --- Shine Vis ----
+	1 threads
+	Reading university_ctf.slv
+	Reading university_ctf.spt
+	 490 pleafs
+	1411 portals
+	Average leafs visible: 80
+	Building PHA...
+	Average leafs hearable: 287
+	Writing university_ctf.slv
+	Done compile level file 'university_ctf.slv'
+	 55.0 seconds elapsed
+	  --- Lighting --- 
+	Extra wide detail tracing
+	Default Lightmap resolution: 16
+	1 threads
+	Reading university_ctf.slv
+	World sky color: (0 0 0)
+	World sun color: (0 0 0)
+	World sun direction: (0.429 0.286 0.857)
+	  259 light emitting surfaces
+	    0 Flares
+	    0 Flare Styles
+	 90 point lights
+	 393 area lights
+	73 x 43 x 5 = 15695 grid
+	  712075 visible samples
+	  98309 occluded samples
+	Writing university_ctf.slv
+	Done compile level file 'university_ctf.slv'
+	 2699 seconds elapsed

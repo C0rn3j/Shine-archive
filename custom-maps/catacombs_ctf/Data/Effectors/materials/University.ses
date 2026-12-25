@@ -1,0 +1,1600 @@
+// Effector Script file
+//
+// Automatically generated for University texture package
+//
+// Version (1.00)
+.StartScript
+
+.Effector 'University/wood4'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wood4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wood3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wood3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wood2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wood2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wood'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wood
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boy1'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boy1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boy2'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boy2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boy3'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boy3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boy4'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boy4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boy5'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boy5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Boytxt'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boytxt
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'University/Boytxt1'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boytxt1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'University/Boytxt2'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boytxt2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'University/Boytxt3'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Boytxt3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'University/doska1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/doska1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/doska2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/doska2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor10'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor10
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor2blue'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor2blue
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor2red'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor2red
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor4'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor5'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor6'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor7'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor7
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor8'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor8
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor9'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor9
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor11'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor11
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/floor12'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/floor12
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/info'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/info
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel4'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel5'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/kafel6'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/kafel6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lara'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lara
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lara2'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lara2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lara3'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lara3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lara4'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lara4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lara5'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lara5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lartxt'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lartxt
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lartxt1'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lartxt1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lartxt2'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lartxt2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/Lartxt3'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/Lartxt3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/metal1'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/metal1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/metal2'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/metal2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/metal3'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/metal3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila2'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila3'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila4'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila5'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/perila6'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/perila6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plafon2'
+(
+  Params
+  (
+    Material = Glass
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plafon2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticblack'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticblack
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticblue'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticblue
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticbrown'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticbrown
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticgreen'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticgreen
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticred'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticred
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/plasticgrey'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/plasticgrey
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky10'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky10
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky11'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky11
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky3'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky4'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky5'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky6'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky7'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky7
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky8'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky8
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky9'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky9
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/sky4'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/sky4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/table1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/table1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/tntx'
+(
+  Params
+  (
+   Material = Glass
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = University/tn##00_06tx
+      Time = 2
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall10'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall10
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall11'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall11
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall12'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall12
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall13'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall13
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall14'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall14
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall15'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall15
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall16'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall16
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall17'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall17
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall4'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall5'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall6'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall7'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall7
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall8'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall8
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'University/wall9'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = University/wall9
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.EndScript

@@ -1,0 +1,411 @@
+// Effector Script file
+//
+// Smoke, Teleporter, LampFlares, Translute
+//
+// Create for project 'COBWEB'
+
+.StartScript
+
+// *********************** Smoke for Vent ****************************
+
+//  **** Smoke-effect ****
+.Effector 'CobwebSmokeVent'
+(
+ ShineMap
+  (
+    NoLightmap
+  )
+   Params
+  (
+    TessSize    = 0
+    Sort        = Opaque
+  )
+  Flare
+  (
+    Flare       = CobwebAnimSmokeVent
+  )
+  Layer '0'
+  (
+    Map         = $lightmap
+  )
+  Layer '1'
+  (
+    Map         = casper/cyan20  
+  )
+)
+
+//  **** AnimSmoke-effect ****
+.Effector 'CobwebAnimSmokeVent'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort        = Additive
+  )
+  ClientEffect  'AnimPolyBlend'
+  (
+    Scale       = 30
+    Orients     (7)
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps = A1/sp_a##00_08
+      Time = 0.1
+      Loop
+    ) 
+    Blend 'ONE ONE'
+  )
+  Layer '2'
+  (
+    Map = A1/sp1_a04
+    TexCoordMod
+    (
+      Scroll
+      (
+        VScroll     = 1
+      )
+    )
+    Blend 'ONE ONE'
+  )
+)
+
+//  ********************** Smoke for Basement ************************
+
+//  **** Smoke-effect ****
+.Effector 'CobwebSmoke01'
+(
+ ShineMap
+  (
+    NoLightmap
+  )
+   Params
+  (
+    TessSize    = 0
+    Sort        = Opaque
+  )
+  Flare
+  (
+    Flare       = CobwebAnimSmoke01
+  )
+  Layer '0'
+  (
+    Map         = $lightmap
+  )
+  Layer '1'
+  (
+    Map         = tech_2/t2_1a4
+  )
+)
+
+.Effector 'CobwebSmoke03'
+(
+  Params
+  (
+    TessSize    = 0
+    Sort        = Opaque
+  )
+  Flare
+  (
+    Flare       = CobwebAnimSmoke03
+  )
+  Layer '0'
+  (
+    Map         = $lightmap
+  )
+  Layer '1'
+  (
+    Map         = tech_2/t2_1a4
+  )
+)
+
+//  **** AnimSmoke-effect ****
+.Effector 'CobwebAnimSmoke01'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort        = Additive
+  )
+  ClientEffect  'AnimPolyBlend'
+  (
+    Scale       = 40
+    Orients     (7)
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps = A1/sp4_a##00_10
+      Time = 0.1
+      Loop
+    ) 
+    Blend 'ONE ONE'
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = A1/sp7_a##00_10
+      Time = 0.1
+      Loop
+    ) 
+    Blend 'ONE ONE'
+  )
+)
+
+.Effector 'CobwebAnimSmoke03'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort        = Additive
+  )
+  ClientEffect  'AnimPolyBlend'
+  (
+    Scale       = 30
+    Orients     (7)
+  )
+  Layer '0'
+  (
+    Sequence
+    (
+      Maps = A1/sp4_a##00_10
+      Time = 0.1
+      Loop
+    ) 
+    Blend 'ONE ONE'
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = A1/sp7_a##00_10
+      Time = 0.1
+      Loop
+    ) 
+    Blend 'ONE ONE'
+  )
+)
+
+//**************************** Teleporter ***************************** 
+
+.Effector 'CobwebTeleport02'
+(
+  ShineMap
+  (
+    NoLightmap	
+  )
+  Params
+  (
+    Sort                   = Water
+    Cull                   = TwoSided
+  )
+  Layer '0'
+  (
+    Map                  = liquids/W01blue03
+    Procedure            = HeavyRain01
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    RgbGen               'Fixed' (0.5 0.6 0.6 0.4)
+
+    TexCoordMod
+    (
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.2
+        Start            = 0
+        Freq             = 0.06
+      )
+    )
+  )
+  Layer '1'
+  (
+    map = sfx/electric6
+    blend 'ONE ONE'
+    rgbGen 'wave'
+    (
+      Type = SawTooth
+      Level = 0
+      Amp = 1
+      Phase = 0
+      Freq = 5
+    )
+    tcMod
+    (
+      Scale (UScale = 1 VScale = 0.5)
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.1
+        Start            = 0
+        Freq             = 1
+      )
+      Scroll (UScroll = 1 VScroll = 1)
+    )
+  )
+  Layer '2'
+  (
+    map = sfx/electric4
+    blend 'ONE ONE'
+    rgbGen 'wave'
+    (
+      Type = Sin
+      Level = 0
+      Amp = 0.5
+      Phase = 0
+      Freq = 1
+    )
+    tcMod
+    (
+      Scale (UScale = 0.5 VScale = 0.5)
+      Turbulence
+      (
+        Const            = 0
+        Scale            = 0.1
+        Start            = 0
+        Freq             = 1
+      )
+      Rotate (Angle = 180)
+      Scroll (UScroll = -1 VScroll = -1)
+    )
+  )
+)
+
+//************************ Lamp with flares ***************************
+
+//**** Lamp-effect ****
+.Effector 'CobwebLamp01'
+(
+  Params
+  (
+    TessSize    = 0
+    Sort        = Opaque
+    //NoSpots	
+  )
+  Flare
+  (
+    Flare       = CobwebCorona01
+  )
+  Layer '0'
+  (
+    Map         = $lightmap
+  )
+  Layer '1'
+  (
+    Map         = T09/LITE05V0
+  )
+)
+
+.Effector 'CobwebLamp05'
+(
+  Params
+  (
+    TessSize    = 0
+    Sort        = Opaque
+    //NoSpots	
+  )
+  Flare
+  (
+    Flare       = CobwebCorona05
+  )
+  Layer '0'
+  (
+    Map         = $lightmap
+  )
+  Layer '1'
+  (
+    Map         = T09/LITE08V1
+  )
+)
+
+//**** AnimFlares-effect ****
+.Effector 'CobwebCorona01'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort        = Additive
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/14
+    Blend                'ONE ONE'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient
+  )
+)
+
+.Effector 'CobwebCorona05'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+  Params
+  (
+    Sort        = Additive
+  )
+  ClientEffect           'PolyBlend'
+  (
+    Scale                = -1
+    Orients              (0)
+  )
+  Layer '0'
+  (
+    Map                  = LENS/lens2
+    Blend                'ONE ONE'
+    NoDepthTest
+    DepthMask
+    RgbGen               = FromClient
+  )
+)
+
+// ************************* Translute *******************************
+
+.Effector 'CobwebTx/TRANSLUT'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    NoSpots
+  )
+
+  Layer '0'
+  (
+    Map                  = CobwebTx/TRANSLUT
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+)
+
+.EndScript
+ 

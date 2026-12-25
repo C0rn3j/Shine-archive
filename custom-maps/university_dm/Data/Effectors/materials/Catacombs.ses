@@ -1,0 +1,582 @@
+// Effector Script file
+//
+// Automatically generated for University texture package
+//
+// Version (1.00)
+.StartScript
+
+.Effector 'Catacombs/boxn1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/boxn1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/boxn2'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/boxn2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/boxn3'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/boxn3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/boxn4'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/boxn4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/flag1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/flag1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/floor1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/floor1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/floor2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/floor2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/floor3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/floor3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/floor4'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/floor4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/floor5'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/floor5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/metal1'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/metal1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/metal2'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/metal2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/money2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/money2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/narkot1'
+(
+  Params
+  (
+    Material = Sand
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/narkot1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/sand1'
+(
+  Params
+  (
+    Material = Sand
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/sand1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'Catacombs/sand2'
+(
+  Params
+  (
+    Material = Sand
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/sand2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/sand4'
+(
+  Params
+  (
+    Material = Sand
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/sand4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/sand5'
+(
+  Params
+  (
+    Material = Sand
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/sand5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/tank1'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/tank1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/tank2'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/tank2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'Catacombs/wall1'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall2'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall4'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall4
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall5'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall5
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall6'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall6
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall7'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall7
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall8'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall8
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wall9'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wall9
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wheel'
+(
+  Params
+  (
+    Material = Soft
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wheel
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wood1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wood1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'Catacombs/wood2'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/wood2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.EndScript

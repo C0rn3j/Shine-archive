@@ -1,0 +1,47 @@
+// Effector Script file
+//
+// Automatically generated for MaxRoom texture package
+//
+// Version (1.00)
+.StartScript
+
+.Effector 'MaxRoom/site'
+(
+  Params
+  (
+   Material = Glass
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Sequence
+    (
+      Maps = MaxRoom/site##01_10w
+      Time = 0.5
+      Loop
+    )
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'Catacombs/boxn1'
+(
+  Params
+  (
+    Material = Wood
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = Catacombs/boxn1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.EndScript

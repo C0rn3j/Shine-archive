@@ -1,0 +1,242 @@
+
+.StartScript
+
+.Effector 'GFDeco1'
+(
+  ShineMap
+  (
+    MapTexture = add2CM5_deco/GFDeco1
+  )
+  Layer '0'
+  (
+    Map                  = T00/BLACK
+    AlphaGen 'Fixed'     = 1
+  )
+  Layer '1'
+  (
+    Map                  = T98/LASR02GB
+    Blend                'ONE ONE'
+    TexGen               = Environment
+    AlphaGen 'Fixed'     = 1
+    TexCoordMod
+    (
+      Scroll
+      (
+        VScroll          = 1
+      )
+    )
+  )
+  Layer '2'
+  (
+    Map = add2CM5_deco/GFDeco1
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+  )
+  Layer '3'
+  (
+    Map = $lightmap
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'BFDeco1'
+(
+  ShineMap
+  (
+    MapTexture = add2CM5_deco/BFDeco1
+  )
+  Layer '0'
+  (
+    Map                  = T00/BLACK
+    AlphaGen 'Fixed'     = 1
+  )
+  Layer '1'
+  (
+    Map                  = T98/LASR02GB
+    Blend                'ONE ONE'
+    TexGen               = Environment
+    AlphaGen 'Fixed'     = 1
+    TexCoordMod
+    (
+      Scroll
+      (
+        VScroll          = 1
+      )
+    )
+  )
+  Layer '2'
+  (
+    Map = add2CM5_deco/BFDeco1
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+  )
+  Layer '3'
+  (
+    Map = $lightmap
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'GWDeco1'
+(
+  ShineMap
+  (
+    MapTexture = add2CM5_deco/GWDeco1
+  )
+  Layer '0'
+  (
+    Map                  = T00/BLACK
+    AlphaGen 'Fixed'     = 1
+  )
+  Layer '1'
+  (
+    Map                  = T98/LASR02GB
+    Blend                'ONE ONE'
+    TexGen               = Environment
+    AlphaGen 'Fixed'     = 1
+    TexCoordMod
+    (
+      Scroll
+      (
+        VScroll          = 1
+      )
+    )
+  )
+  Layer '2'
+  (
+    Map = add2CM5_deco/GWDeco1
+    Blend 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+  )
+  Layer '3'
+  (
+    Map = $lightmap
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'BWDeco1'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    Cull                 = TwoSided
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = add2CM5_deco/BWDeco1
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+
+.Effector 'BWDeco2'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    Cull                 = TwoSided
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = add2CM5_deco/BWDeco2
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+
+.Effector 'BWDeco3'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    Cull                 = TwoSided
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = add2CM5_deco/BWDeco3
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+.Effector 'BWDeco4'
+(
+  ShineMap
+  (
+    Transhole
+    LMRes = 16
+    LFType = Alpha
+    LFPerPixel
+  )
+  Params
+  (
+    Material             = Metal
+    Cull                 = TwoSided
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map 		 = add2CM5_deco/BWDeco4
+    Blend                'ONE ZERO'
+    AlphaFunc            = GE128
+    DepthMask
+    RgbGen               = Identity
+  )
+  Layer '1'
+  (
+    Map                  = $lightmap
+    RgbGen               = Identity
+    Blend                'DST_COLOR ZERO'
+    DepthFunc            = Equal
+  )
+)
+
+.EndScript

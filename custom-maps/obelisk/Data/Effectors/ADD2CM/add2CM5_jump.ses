@@ -1,0 +1,51 @@
+// It's a Cool jump
+// Nothing special. FLOR04N2.tga + TLPR03A#0_8.tga + 2 hours in Ps
+
+.StartScript
+
+.Effector 'GJ'
+(
+  Params
+  (
+    NoSpots
+    Material             = Metal
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Blend                'DST_COLOR ZERO'
+    Sequence
+    (
+      Maps               = add2CM5_jump/GJ#0_8
+      Time               = 0.05
+      Loop
+    )
+  )
+)
+
+.Effector 'BJ'
+(
+  Params
+  (
+    NoSpots
+    Material             = Metal
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Blend                'DST_COLOR ZERO'
+    Sequence
+    (
+      Maps               = add2CM5_jump/BJ#0_8
+      Time               = 0.05
+      Loop
+    )
+  )
+)
+.EndScript

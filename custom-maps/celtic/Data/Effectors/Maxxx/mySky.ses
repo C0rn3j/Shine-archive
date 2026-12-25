@@ -1,0 +1,49 @@
+// This effectors is created me for participation in competition spent of a magazine 
+// "Game.EXE" " Hired Team - Trial ".
+// Sky
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000
+
+
+.StartScript
+
+.Effector 'MaxxxStarNight'
+(
+  Params
+  (
+  Nomipmaps
+    Sort                 = 2
+    SkyBox               = celtic_sky/maxxxsky99
+    SkyTessPoint 	 (-1024 -400 0)
+    SkySmoothZone0 	 = 2000
+    SkySmoothZone1 	 = 6000
+    SkySmoothLayersMask  = 3
+  )
+  Layer '0'
+  (
+    DepthMask            = False
+    Map                  = celtic_sky/maxxx_cloud1_UP	
+    CloudsDepth          = 2048
+    CloudsSpeed          = 0.45
+    CloudsSize           = 8
+    SkyPointColor  	       (0.10 0.10 0.50)
+    SkySmoothCornerColor0      (0.05 0.05 0.25) 
+    SkySmoothCornerColor1      (0.01 0.01 0.10)
+    SkyCornerColor             (0 0 0)
+  )
+  Layer '1'
+  (
+    Map 		 = celtic_sky/star_sky
+    Blend 		 'ONE ONE'
+    CloudsDepth 	 = 2100
+    CloudsSpeed 	 = 0
+    CloudsSize 		 = 16
+    SkyPointColor  	       (0 0 0) 
+    SkySmoothCornerColor0      (0.30 0.30 0.30)
+    SkySmoothCornerColor1      (0.70 0.70 0.70)
+    SkyCornerColor             (1 1 1)
+  )
+)
+
+.EndScript

@@ -1,0 +1,106 @@
+.StartScript
+
+.Effector 'alex/treec'
+(
+  Params
+  (
+    Material = Sand
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = alex/treec
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+
+.Effector 'ALXTXT/Obochina3'
+(
+  Params
+  (
+    Material = Sand
+    NoSpots
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = ALXTXT/Obochina3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'ALXTXT/wood19'
+(
+  Params
+  (
+    Material = Pol
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = ALXTXT/wood19
+    Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'ALXTXT/wood14'
+(
+  Params
+  (
+    Material = Pol
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = ALXTXT/wood14
+    Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'ALXTXT/kover1'
+(
+  Params
+  (
+    Material = Pol
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = ALXTXT/kover1
+    Blend 'DST_COLOR ZERO'
+  )
+)
+.Effector 'ObjectX'
+(
+  Params
+  (
+    Cull = TwoSided
+    NoMipmaps
+    Sort = Opaque
+  )
+
+  Layer '0'
+  (
+    Map         = alxtxt/lewobjX
+    NoDepthTest
+
+  )
+)
+
+
+.EndScript

@@ -1,0 +1,340 @@
+// - Все печёте?
+// - Хотелось бы...
+
+.StartScript
+
+.Effector 'BL0'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (.2 .2 1 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL0
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'BL0v2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN04
+    RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL0
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+
+.Effector 'BL1'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (.2 .2 1 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL1
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'BL2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (.2 .2 1 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL2
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'BL2v2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN04
+    RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL2
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'BL3'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (.2 .2 1 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/BL3
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'GL1'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (1 1 0 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/GL1
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'GL2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (1 1 0 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/GL2
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'GL2v2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN04
+    RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/Gl2
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'GL3'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN07
+    RgbStyle 'Fixed' (1 1 0 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/GL3
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'RL1'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN06
+    RgbStyle 'Fixed' (1 0 0 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/RL1
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.Effector 'RL2'
+(
+  ShineMap
+  (
+    SurfLight = 100
+  )
+  Params
+  (
+  )
+  Flare
+  (
+    Flare = LensFlareN06
+    RgbStyle 'Fixed' (1 0 0 1)
+    //RgbStyle = Identity
+    ColorScale = 1
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = add2CM5_lights/RL2
+    Blend 'DST_COLOR ZERO'
+    ;TexGen = Environment
+  )
+)
+
+.EndScript

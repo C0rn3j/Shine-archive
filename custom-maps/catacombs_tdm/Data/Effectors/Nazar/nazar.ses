@@ -1,0 +1,34 @@
+.StartScript
+
+.Effector 'Nazar/water'
+(
+  Params
+  (
+    TessSize             = 32
+    NoDeformEdges
+    DeformVertexes       'Wave'
+    (
+      Div                = 150
+      DeformGen
+      (
+        Type             = Sin 
+        Level            = 0
+        Amp              = 4.1 
+        Phase            = 0
+        Freq             = .4 
+      )
+    )
+  )
+  Layer '0'
+  (
+    Map                  = $lightmap
+  )
+  Layer '1'
+  (
+    Map                  = T10/WATR02C1
+    Blend                'DST_COLOR ZERO'
+    AlphaGen 'Fixed'     = 1
+  )
+)
+
+.EndScript

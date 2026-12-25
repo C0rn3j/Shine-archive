@@ -1,0 +1,46 @@
+// This effectors is created me for participation in competition spent of a magazine 
+// "Game.EXE" " Hired Team - Trial ".
+//
+// My custom textures - materials
+//  
+// Copyright 2000
+// by Maxxx 20.12.2000 Version 1.1
+
+.StartScript
+
+.Effector 'celtic_latest/earth1_snow'
+(
+  Params
+  (
+    Material = Snow
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = celtic_latest/earth1_snow
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+
+.Effector 'celtic_latest/earth2_cool'
+(
+  Params
+  (
+    Material = Dirty
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = celtic_latest/earth2_cool
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.EndScript

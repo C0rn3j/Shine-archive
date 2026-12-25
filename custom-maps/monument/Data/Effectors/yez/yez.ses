@@ -1,0 +1,385 @@
+.StartScript
+
+.Effector 'yez/BRICK'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/BRICK
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/floor_brick'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/floor_brick
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/floor_rock'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/floor_rock
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/grim'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/grim
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/floor3'
+(
+  Params
+  (
+    Material = Metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/floor3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/met01'
+(
+  Params
+  (
+    Material = metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/met01
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/mramor'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/mramor
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/rock01'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/rock01
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/stone3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/stone3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/stone256'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/stone256
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/stucco'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/stucco
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/stucco3'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/stucco3
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/wbrick'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/wbrick
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/dog'
+(
+  Params
+  (
+    Material = Stone
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/dog
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'yez/lamp2'
+(
+  Params
+  (
+    Material = metal
+  )
+  Layer '0'
+  (
+    Map = $lightmap
+  )
+  Layer '1'
+  (
+    Map = yez/lamp2
+    Blend 'DST_COLOR ZERO'
+  )
+)
+
+.Effector 'EnvYez'
+(
+  Params
+  (
+    Material 		 = Metal
+  )
+  Layer '0'
+  (
+    Map 		 = $lightmap
+  )
+  Layer '1'
+  (
+    Map 		 = yez/metal
+    Blend 		 'DST_COLOR ZERO'
+  )
+  Layer '2'
+  (
+    Map 		 = yez/yenv
+    TexGen  		 = Environment
+    Blend 		 'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    AlphaGen 		 'Fixed' (0.18)
+    tcMod
+    (
+      Scale
+      (
+        UScale 		 = 1.1
+        VScale 		 = 1.3
+      )
+    )
+  )
+)
+.Effector 'sunsky'
+
+(
+  Params
+  (
+    Nomipmaps
+    Sort                 = 2
+    SkyBox               = yez/SKY11
+    SkyTessPoint 	 (0 0 0)
+    SkySmoothZone0 	 = 4000
+    SkySmoothZone1 	 = 8000
+    SkySmoothLayersMask  = 3
+  )
+  Layer '0'
+  (
+    DepthMask            = False
+    Map                  = yez/CLOUD2
+    CloudsDepth          = 2048
+    CloudsSpeed          = 0.25
+    CloudsSize           = 4
+    SkyPointColor  	       (1 1 1) 
+    SkySmoothCornerColor0      (1 1 1) 
+    SkySmoothCornerColor1      (1 1 1)
+    SkyCornerColor             (1 1 1)
+  )
+)
+
+.Effector 'yglow'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+ 
+  Layer '0'
+  (
+    Map                  = yez/glow
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+       AlphaGen 		 'VertDecay' (0.9 0 200)
+    TexCoordMod
+    (
+      Scroll
+      (
+        UScroll          = -0.05
+      )
+    )
+  )
+)
+.Effector 'yglow2'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+ 
+  Layer '0'
+  (
+    Map                  = yez/glow
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+       AlphaGen 		 'VertDecay' (1 0 190)
+    TexCoordMod
+    (
+      Scroll
+      (
+        UScroll          = -0.05
+      )
+    )
+  )
+)
+.Effector 'teslaYez'
+(
+  ShineMap
+  (
+    NoLightmap
+  )
+ 
+  Layer '0'
+  (
+    Map                  =yez/electricY
+    Blend                'SRC_ALPHA ONE_MINUS_SRC_ALPHA'
+    tcMod
+    {
+      Scale {UScale = 0.5 VScale = 0.5}
+      Turbulence
+      {
+        Const            = 0
+        Scale            = 0.1
+        Start            = 0
+        Freq             = 1
+      }
+      Rotate {Angle = 180}
+      Scroll {UScroll = -1 VScroll = -1}
+    }
+  )
+)
+
+.EndScript
